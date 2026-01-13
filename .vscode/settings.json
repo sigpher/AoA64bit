@@ -1,10 +1,5 @@
 {
   "files.exclude": {
-    "": true,
-    "**/*.exe": true,
-    "**/*.EXE": true,
-    "**/*.obj": true,
-    "**/*.OBJ": true,
-    "**/*.lnk": true
+    "": true
   }
 }
